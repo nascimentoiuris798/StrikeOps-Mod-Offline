@@ -1,0 +1,2 @@
+# StrikeOps-Mod-Offline
+Mod
